@@ -2,7 +2,7 @@
 
 A small macOS app that reads an Icom IC-7300’s clock and sets its **date, local time, and UTC offset from your Mac** over USB.
 
-![IC-7300 Clock showing the USB port, Check Clock and Sync from Mac buttons, and a successful clock read](docs/ic-7300-clock.png)
+![IC-7300 Clock showing the USB port, Check Clock and Sync from Mac buttons, and a successful clock read](docs/ic-7300-clock.jpg)
 
 The screenshot shows the installed app after a successful read-only clock check.
 
