@@ -6,6 +6,7 @@
 - [x] Add compiled Mac interface and bundle builder.
 - [x] Verify the installed application’s read-only Check Clock action.
 - [x] Document requirements, build, and use.
+- [x] Include an actual app-window screenshot in the README.
 - [ ] Consider optional automatic correction on reconnect as a separate feature.
 
 ## Blockers

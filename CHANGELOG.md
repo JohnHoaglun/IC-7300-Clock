@@ -8,6 +8,7 @@ The canonical current version is in VERSION.
 - Add local app builder, bundled Python backend, and generated version metadata.
 - Verify the packaged and installed app’s read-only radio operation.
 - Add public build and usage documentation.
+- Include an actual application screenshot in the README.
 
 ## 0.0.2
 

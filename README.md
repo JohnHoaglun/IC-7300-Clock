@@ -2,6 +2,10 @@
 
 A small macOS app that reads an Icom IC-7300’s clock and sets its **date, local time, and UTC offset from your Mac** over USB.
 
+![IC-7300 Clock showing the USB port, Check Clock and Sync from Mac buttons, and a successful clock read](docs/ic-7300-clock.png)
+
+The screenshot shows the installed app after a successful read-only clock check.
+
 Useful when the radio’s clock has reset or drifted. It does not repair the backup battery or keep time while the radio is disconnected. See [Icom’s clock-backup guidance](https://icomamericasupport.zendesk.com/hc/en-us/articles/35050809291668-IC7300-Instruction-Manuals-and-FAQs).
 
 ## What it does
